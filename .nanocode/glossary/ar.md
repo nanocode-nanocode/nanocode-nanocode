@@ -1,28 +1,56 @@
-# ar Glossary
+# دليل Nanocode بالعربية
 
-## Sources
+## ما هو Nanocode؟
 
-- PR #9947: https://github.com/nanocode-nanocode/nanocode-nanocode/pull/9947
+Nanocode هو أداة برمجة مدعومة بالذكاء الاصطناعي تعمل على جهازك المحلي. يوفر نظام وكيل (Agent) مع إمكانية الوصول إلى أدوات متنوعة مثل تنفيذ الأوامر الطرفية، عمليات الملفات، والوصول إلى الإنترنت.
 
-## Do Not Translate (Locale Additions)
+## التثبيت
 
-- `Nanocode` (preserve casing in prose; keep `nanocode` only in commands, package names, paths, or code)
-- `Nanocode CLI`
-- `CLI`, `TUI`, `MCP`, `OAuth`
-- Commands, flags, file paths, and code literals (keep exactly as written)
+### تثبيت سريع
+```bash
+curl -fsSL https://nanocode.ai/install | bash
+```
 
-## Preferred Terms
+### عبر npm
+```bash
+npm i -g nanocode@latest
+```
 
-No PR-backed term mappings yet. Add entries here when review PRs introduce repeated wording corrections.
+### عبر Homebrew
+```bash
+brew install nanocode-nanocode/tap/nanocode
+```
 
-## Guidance
+## الاستخدام الأساسي
 
-- Prefer natural Arabic phrasing over literal translation
-- Keep tone clear and direct in UI labels and docs prose
-- Preserve technical artifacts exactly: commands, flags, code, URLs, model IDs, and file paths
-- For RTL text, treat code, commands, and paths as LTR artifacts and keep their character order unchanged
+```bash
+cd مشروعك
+nanocode
+```
 
-## Avoid
+## الوكلاء (Agents)
 
-- Avoid translating product and protocol names that are fixed identifiers
-- Avoid mixing multiple Arabic terms for the same recurring UI action once a preferred term is established
+يتضمن Nanocode وكيلين مدمجين:
+
+- **build** - الوكيل الافتراضي بصلاحيات كاملة للتطوير
+- **plan** - وكيل للقراءة فقط للتحليل واستكشاف الكود
+
+للمساعدة في المهام المعقدة، استخدم `@general` في رسائلك.
+
+## المميزات الرئيسية
+
+- يعمل محلياً بالكامل
+- دعم نماذج AI متعددة (OpenAI, Anthropic, Google, وغيرها)
+- نظام أدوات متكامل (terminal, ملفات, web)
+- دعم Git
+- واجهة طرفية تفاعلية (TUI)
+- إضافات (Plugins) قابلة للتوسيع
+
+## ضبط الإعدادات
+
+يمكنك ضبط Nanocode من خلال ملف `nanocode.jsonc` الموجود في المجلد `.nanocode/`.
+
+## المجتمع
+
+- [Discord](https://discord.gg/nanocode)
+- [GitHub](https://github.com/nanocode-nanocode/nanocode-nanocode)

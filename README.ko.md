@@ -10,8 +10,8 @@
 <p align="center">오픈 소스 AI 코딩 에이전트.</p>
 <p align="center">
   <a href="https://nanocode.ai/discord"><img alt="Discord" src="https://img.shields.io/discord/1391832426048651334?style=flat-square&label=discord" /></a>
-  <a href="https://www.npmjs.com/package/nanocode-ai"><img alt="npm" src="https://img.shields.io/npm/v/nanocode-ai?style=flat-square" /></a>
-  <a href="https://github.com/nanocode-nanocode/nanocode-nanocode/actions/workflows/publish.yml"><img alt="Build status" src="https://img.shields.io/github/actions/workflow/status/nanocode-nanocode/nanocode-nanocode/publish.yml?style=flat-square&branch=dev" /></a>
+  <a href="https://www.npmjs.com/package/nanocode"><img alt="npm" src="https://img.shields.io/npm/v/nanocode?style=flat-square" /></a>
+  <a href="https://github.com/nanocode-nanocode/nanocode-nanocode"><img alt="GitHub" src="https://img.shields.io/github/stars/nanocode-nanocode/nanocode-nanocode?style=flat-square" /></a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 curl -fsSL https://nanocode.ai/install | bash
 
 # 패키지 매니저
-npm i -g nanocode-ai@latest        # bun/pnpm/yarn 도 가능
+npm i -g nanocode@latest        # bun/pnpm/yarn 도 가능
 scoop install nanocode             # Windows
 choco install nanocode             # Windows
 brew install nanocode-nanocode/tap/nanocode # macOS 및 Linux (권장, 항상 최신)
