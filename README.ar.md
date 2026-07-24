@@ -47,7 +47,7 @@
 
 ```bash
 # YOLO
-curl -fsSL https://nanocode.ai/install | bash
+curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 
 # مديري الحزم
 npm i -g nanocode@latest        # او bun/pnpm/yarn
@@ -93,8 +93,8 @@ scoop bucket add extras; scoop install extras/nanocode-desktop
 
 ```bash
 # امثلة
-NANOCODE_INSTALL_DIR=/usr/local/bin curl -fsSL https://nanocode.ai/install | bash
-XDG_BIN_DIR=$HOME/.local/bin curl -fsSL https://nanocode.ai/install | bash
+NANOCODE_INSTALL_DIR=/usr/local/bin curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
+XDG_BIN_DIR=$HOME/.local/bin curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 ```
 
 ### Agents

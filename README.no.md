@@ -47,7 +47,7 @@
 
 ```bash
 # YOLO
-curl -fsSL https://nanocode.ai/install | bash
+curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 
 # Pakkehåndterere
 npm i -g nanocode@latest        # eller bun/pnpm/yarn
@@ -93,8 +93,8 @@ Installasjonsskriptet bruker følgende prioritet for installasjonsstien:
 
 ```bash
 # Eksempler
-NANOCODE_INSTALL_DIR=/usr/local/bin curl -fsSL https://nanocode.ai/install | bash
-XDG_BIN_DIR=$HOME/.local/bin curl -fsSL https://nanocode.ai/install | bash
+NANOCODE_INSTALL_DIR=/usr/local/bin curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
+XDG_BIN_DIR=$HOME/.local/bin curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 ```
 
 ### Agents

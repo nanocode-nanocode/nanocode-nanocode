@@ -4,7 +4,7 @@
 
 ```bash
 # Quick install
-curl -fsSL https://nanocode.ai/install | bash
+curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 
 # npm
 npm i -g nanocode@latest

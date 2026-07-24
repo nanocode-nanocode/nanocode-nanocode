@@ -8,7 +8,7 @@ Nanocode هو أداة برمجة مدعومة بالذكاء الاصطناعي
 
 ### تثبيت سريع
 ```bash
-curl -fsSL https://nanocode.ai/install | bash
+curl -fsSL https://raw.githubusercontent.com/nanocode-nanocode/nanocode-nanocode/nanocode-fork/install | bash
 ```
 
 ### عبر npm
