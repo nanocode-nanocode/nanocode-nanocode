@@ -17,10 +17,10 @@ export function TestTuiContexts(
   return (
     <TuiPathsProvider
       value={{
-        cwd: props.cwd ?? props.directory ?? "/tmp/opencode/packages/tui",
-        home: "/tmp/opencode/home",
-        state: "/tmp/opencode/state",
-        worktree: "/tmp/opencode",
+        cwd: props.cwd ?? props.directory ?? "/tmp/nanocode/packages/tui",
+        home: "/tmp/nanocode/home",
+        state: "/tmp/nanocode/state",
+        worktree: "/tmp/nanocode",
         ...props.paths,
       }}
     >

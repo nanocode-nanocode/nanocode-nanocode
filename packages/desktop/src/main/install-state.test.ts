@@ -10,10 +10,10 @@ describe("hasExistingAppState", () => {
     expect(hasExistingAppState([file("Local State"), directory("Crashpad")])).toBe(false)
   })
 
-  test("recognizes state written by an earlier OpenCode launch", () => {
-    expect(hasExistingAppState([file("opencode.settings")])).toBe(true)
-    expect(hasExistingAppState([file("opencode.global.dat")])).toBe(true)
+  test("recognizes state written by an earlier Nanocode launch", () => {
+    expect(hasExistingAppState([file("nanocode.settings")])).toBe(true)
+    expect(hasExistingAppState([file("nanocode.global.dat")])).toBe(true)
     expect(hasExistingAppState([file("window-state-abc.json")])).toBe(true)
-    expect(hasExistingAppState([directory("opencode")])).toBe(true)
+    expect(hasExistingAppState([directory("nanocode")])).toBe(true)
   })
 })

@@ -1,13 +1,13 @@
 import { Component, Show, createMemo, createResource, onMount, type JSX } from "solid-js"
-import { Button } from "@opencode-ai/ui/button"
-import { Icon } from "@opencode-ai/ui/icon"
-import { Select } from "@opencode-ai/ui/select"
-import { Switch } from "@opencode-ai/ui/switch"
-import { TextField } from "@opencode-ai/ui/text-field"
-import { Tooltip } from "@opencode-ai/ui/tooltip"
-import { Tag } from "@opencode-ai/ui/v2/badge-v2"
-import { useTheme, type ColorScheme } from "@opencode-ai/ui/theme/context"
-import { useDialog } from "@opencode-ai/ui/context/dialog"
+import { Button } from "@nanocode-ai/ui/button"
+import { Icon } from "@nanocode-ai/ui/icon"
+import { Select } from "@nanocode-ai/ui/select"
+import { Switch } from "@nanocode-ai/ui/switch"
+import { TextField } from "@nanocode-ai/ui/text-field"
+import { Tooltip } from "@nanocode-ai/ui/tooltip"
+import { Tag } from "@nanocode-ai/ui/v2/badge-v2"
+import { useTheme, type ColorScheme } from "@nanocode-ai/ui/theme/context"
+import { useDialog } from "@nanocode-ai/ui/context/dialog"
 import { useParams } from "@solidjs/router"
 import { useLanguage } from "@/context/language"
 import { usePermission } from "@/context/permission"
@@ -481,7 +481,7 @@ export const SettingsGeneral: Component = () => {
           description={
             <>
               {language.t("settings.general.row.theme.description")}{" "}
-              <Link href="https://opencode.ai/docs/themes/">{language.t("common.learnMore")}</Link>
+              <Link href="https://nanocode.ai/docs/themes/">{language.t("common.learnMore")}</Link>
             </>
           }
         >

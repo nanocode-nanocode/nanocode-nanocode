@@ -1,7 +1,7 @@
-export * as OpenCode from "./opencode"
+export * as Nanocode from "./nanocode"
 export * as Tool from "./tool"
 
-export { ClientError } from "@opencode-ai/client/effect"
+export { ClientError } from "@nanocode-ai/client/effect"
 export {
   AbsolutePath,
   Agent,
@@ -13,5 +13,5 @@ export {
   Session,
   SessionInput,
   SessionMessage,
-} from "@opencode-ai/client/effect"
-export type { OpenCodeEvent } from "@opencode-ai/client/effect"
+} from "@nanocode-ai/client/effect"
+export type { NanocodeEvent } from "@nanocode-ai/client/effect"

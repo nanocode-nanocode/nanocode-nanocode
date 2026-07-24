@@ -1,6 +1,6 @@
-# OpenCode Desktop
+# Nanocode Desktop
 
-The OpenCode Desktop app, built with Electron.
+The Nanocode Desktop app, built with Electron.
 
 ## Development
 

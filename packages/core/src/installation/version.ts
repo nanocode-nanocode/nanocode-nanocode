@@ -1,8 +1,8 @@
 declare global {
-  const OPENCODE_VERSION: string
-  const OPENCODE_CHANNEL: string
+  const NANOCODE_VERSION: string
+  const NANOCODE_CHANNEL: string
 }
 
-export const InstallationVersion = typeof OPENCODE_VERSION === "string" ? OPENCODE_VERSION : "local"
-export const InstallationChannel = typeof OPENCODE_CHANNEL === "string" ? OPENCODE_CHANNEL : "local"
+export const InstallationVersion = typeof NANOCODE_VERSION === "string" ? NANOCODE_VERSION : "local"
+export const InstallationChannel = typeof NANOCODE_CHANNEL === "string" ? NANOCODE_CHANNEL : "local"
 export const InstallationLocal = InstallationChannel === "local"

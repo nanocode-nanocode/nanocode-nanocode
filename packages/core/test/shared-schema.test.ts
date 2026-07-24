@@ -1,35 +1,35 @@
 import { expect, test } from "bun:test"
 import { Schema } from "effect"
-import { AgentV2 } from "@opencode-ai/core/agent"
-import { ModelV2 } from "@opencode-ai/core/model"
-import { SessionV2 } from "@opencode-ai/core/session"
-import { Agent } from "@opencode-ai/schema/agent"
-import { Location } from "@opencode-ai/schema/location"
-import { Model } from "@opencode-ai/schema/model"
-import { AgentAttachment, FileAttachment, Prompt, Source } from "@opencode-ai/schema/prompt"
-import { Provider } from "@opencode-ai/schema/provider"
-import { Project } from "@opencode-ai/schema/project"
-import { ProjectDirectories } from "@opencode-ai/schema/project-directories"
-import { PermissionV1 } from "@opencode-ai/schema/permission-v1"
-import { Session } from "@opencode-ai/schema/session"
-import { SessionInput } from "@opencode-ai/schema/session-input"
-import { SessionMessage } from "@opencode-ai/schema/session-message"
-import { Workspace } from "@opencode-ai/schema/workspace"
-import { Command } from "@opencode-ai/schema/command"
-import { Connection } from "@opencode-ai/schema/connection"
-import { Credential } from "@opencode-ai/schema/credential"
-import { FileSystem } from "@opencode-ai/schema/filesystem"
-import { Integration } from "@opencode-ai/schema/integration"
-import { LLM } from "@opencode-ai/schema/llm"
-import { Permission } from "@opencode-ai/schema/permission"
-import { Plugin } from "@opencode-ai/schema/plugin"
-import { Pty } from "@opencode-ai/schema/pty"
-import { Reference } from "@opencode-ai/schema/reference"
-import { SessionTodo } from "@opencode-ai/schema/session-todo"
-import { Skill } from "@opencode-ai/schema/skill"
-import { AbsolutePath, DateTimeUtcFromMillis, optional, statics } from "@opencode-ai/schema/schema"
-import { ProviderV2 } from "@opencode-ai/core/provider"
-import { PluginV2 } from "@opencode-ai/core/plugin"
+import { AgentV2 } from "@nanocode-ai/core/agent"
+import { ModelV2 } from "@nanocode-ai/core/model"
+import { SessionV2 } from "@nanocode-ai/core/session"
+import { Agent } from "@nanocode-ai/schema/agent"
+import { Location } from "@nanocode-ai/schema/location"
+import { Model } from "@nanocode-ai/schema/model"
+import { AgentAttachment, FileAttachment, Prompt, Source } from "@nanocode-ai/schema/prompt"
+import { Provider } from "@nanocode-ai/schema/provider"
+import { Project } from "@nanocode-ai/schema/project"
+import { ProjectDirectories } from "@nanocode-ai/schema/project-directories"
+import { PermissionV1 } from "@nanocode-ai/schema/permission-v1"
+import { Session } from "@nanocode-ai/schema/session"
+import { SessionInput } from "@nanocode-ai/schema/session-input"
+import { SessionMessage } from "@nanocode-ai/schema/session-message"
+import { Workspace } from "@nanocode-ai/schema/workspace"
+import { Command } from "@nanocode-ai/schema/command"
+import { Connection } from "@nanocode-ai/schema/connection"
+import { Credential } from "@nanocode-ai/schema/credential"
+import { FileSystem } from "@nanocode-ai/schema/filesystem"
+import { Integration } from "@nanocode-ai/schema/integration"
+import { LLM } from "@nanocode-ai/schema/llm"
+import { Permission } from "@nanocode-ai/schema/permission"
+import { Plugin } from "@nanocode-ai/schema/plugin"
+import { Pty } from "@nanocode-ai/schema/pty"
+import { Reference } from "@nanocode-ai/schema/reference"
+import { SessionTodo } from "@nanocode-ai/schema/session-todo"
+import { Skill } from "@nanocode-ai/schema/skill"
+import { AbsolutePath, DateTimeUtcFromMillis, optional, statics } from "@nanocode-ai/schema/schema"
+import { ProviderV2 } from "@nanocode-ai/core/provider"
+import { PluginV2 } from "@nanocode-ai/core/plugin"
 
 test("Core reuses the canonical shared schemas", async () => {
   const [
@@ -55,27 +55,27 @@ test("Core reuses the canonical shared schemas", async () => {
     coreSchema,
     coreWorkspace,
   ] = await Promise.all([
-    import("@opencode-ai/core/command"),
-    import("@opencode-ai/core/integration/connection"),
-    import("@opencode-ai/core/credential"),
-    import("@opencode-ai/core/filesystem"),
-    import("@opencode-ai/core/integration"),
-    import("@opencode-ai/core/location"),
-    import("@opencode-ai/llm"),
-    import("@opencode-ai/core/permission"),
-    import("@opencode-ai/core/v1/permission"),
-    import("@opencode-ai/core/project/copy"),
-    import("@opencode-ai/core/pty"),
-    import("@opencode-ai/core/project/schema"),
-    import("@opencode-ai/core/reference"),
-    import("@opencode-ai/core/session/input"),
-    import("@opencode-ai/core/session/message"),
-    import("@opencode-ai/core/session/todo"),
-    import("@opencode-ai/core/session/prompt"),
-    import("@opencode-ai/core/skill"),
-    import("@opencode-ai/core/v2-schema"),
-    import("@opencode-ai/core/schema"),
-    import("@opencode-ai/core/workspace"),
+    import("@nanocode-ai/core/command"),
+    import("@nanocode-ai/core/integration/connection"),
+    import("@nanocode-ai/core/credential"),
+    import("@nanocode-ai/core/filesystem"),
+    import("@nanocode-ai/core/integration"),
+    import("@nanocode-ai/core/location"),
+    import("@nanocode-ai/llm"),
+    import("@nanocode-ai/core/permission"),
+    import("@nanocode-ai/core/v1/permission"),
+    import("@nanocode-ai/core/project/copy"),
+    import("@nanocode-ai/core/pty"),
+    import("@nanocode-ai/core/project/schema"),
+    import("@nanocode-ai/core/reference"),
+    import("@nanocode-ai/core/session/input"),
+    import("@nanocode-ai/core/session/message"),
+    import("@nanocode-ai/core/session/todo"),
+    import("@nanocode-ai/core/session/prompt"),
+    import("@nanocode-ai/core/skill"),
+    import("@nanocode-ai/core/v2-schema"),
+    import("@nanocode-ai/core/schema"),
+    import("@nanocode-ai/core/workspace"),
   ])
 
   const schemas = [

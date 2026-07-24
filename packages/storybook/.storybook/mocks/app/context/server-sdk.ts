@@ -1,6 +1,6 @@
 const providers = [
-  "opencode",
-  "opencode-go",
+  "nanocode",
+  "nanocode-go",
   "anthropic",
   "openai",
   "google",
