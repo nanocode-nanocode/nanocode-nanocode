@@ -10,7 +10,7 @@ const lake = deployAws ? await import("./lake") : undefined
 
 const cluster = planetscale.getDatabaseOutput({
   name: "nanocode",
-  organization: "anomalyco",
+  organization: "nanocode-nanocode",
 })
 
 const branch =

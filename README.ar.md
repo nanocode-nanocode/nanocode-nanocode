@@ -53,7 +53,7 @@ curl -fsSL https://nanocode.ai/install | bash
 npm i -g nanocode-ai@latest        # او bun/pnpm/yarn
 scoop install nanocode             # Windows
 choco install nanocode             # Windows
-brew install anomalyco/tap/nanocode # macOS و Linux (موصى به، دائما محدث)
+brew install nanocode-nanocode/tap/nanocode # macOS و Linux (موصى به، دائما محدث)
 brew install nanocode              # macOS و Linux (صيغة brew الرسمية، تحديث اقل)
 sudo pacman -S nanocode            # Arch Linux (Stable)
 paru -S nanocode-bin               # Arch Linux (Latest from AUR)

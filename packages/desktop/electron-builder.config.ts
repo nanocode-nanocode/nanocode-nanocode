@@ -125,7 +125,7 @@ function getConfig() {
         appId,
         productName: "Nanocode Beta",
         protocols: { name: "Nanocode Beta", schemes: ["nanocode"] },
-        publish: { provider: "github", owner: "anomalyco", repo: "nanocode-beta", channel: "latest" },
+        publish: { provider: "github", owner: "nanocode-nanocode", repo: "nanocode-beta", channel: "latest" },
         rpm: { packageName: "nanocode-beta" },
       }
     }
@@ -135,7 +135,7 @@ function getConfig() {
         appId,
         productName: "Nanocode",
         protocols: { name: "Nanocode", schemes: ["nanocode"] },
-        publish: { provider: "github", owner: "anomalyco", repo: "nanocode", channel: "latest" },
+        publish: { provider: "github", owner: "nanocode-nanocode", repo: "nanocode", channel: "latest" },
         deb: { fpm: [legacyDesktopEntryFpm] },
         rpm: { packageName: "nanocode", fpm: [legacyDesktopEntryFpm] },
       }

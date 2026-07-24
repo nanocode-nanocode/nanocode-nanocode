@@ -139,9 +139,9 @@ export default function Download() {
                 </code>
                 <CopyStatus />
               </button>
-              <button data-component="cli-row" onClick={handleCopyClick("brew install anomalyco/tap/nanocode")}>
+              <button data-component="cli-row" onClick={handleCopyClick("brew install nanocode-nanocode/tap/nanocode")}>
                 <code>
-                  brew install <strong>anomalyco/tap/nanocode</strong>
+                  brew install <strong>nanocode-nanocode/tap/nanocode</strong>
                 </code>
                 <CopyStatus />
               </button>

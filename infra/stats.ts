@@ -106,7 +106,7 @@ export const inferenceEvent = new sst.Linkable("InferenceEvent", {
 
 const cluster = planetscale.getDatabaseOutput({
   name: "nanocode-stats",
-  organization: "anomalyco",
+  organization: "nanocode-nanocode",
 })
 
 const branch =
