@@ -1,4 +1,25 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ff6a3d&height=200&section=header&text=NanoCode&fontSize=50&fontColor=ffffff&animation=fadeIn"/>
+</p>
 
+<p align="center">
+  <b>⚡ Build powerful apps with simplicity</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/npm-v1.0.0-007ACC?style=for-the-badge&logo=npm&logoColor=white" />
+  <img src="https://img.shields.io/badge/build-passing-00C853?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/license-MIT-616161?style=for-the-badge" />
+</p>
+
+---
+
+## ✨ About NanoCode
+
+NanoCode is a modern developer tool designed to make coding faster, simpler, and more powerful.
+
+---
 
 ### Installation
 
@@ -19,11 +40,5 @@ brew install nanocode-nanocode/tap/nanocode
 cd your-project
 nanocode
 ```
-
-### About
-
-Nanocode is an AI-powered coding assistant that runs locally on your machine. It provides an agent system with access to tools including shell execution, file operations, and web access.
-
-Built and maintained by [nanocode-nanocode](https://github.com/nanocode-nanocode).
 
 **Community** [Discord](https://discord.gg/nanocode) | [GitHub](https://github.com/nanocode-nanocode/nanocode-nanocode)
